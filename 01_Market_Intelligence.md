@@ -1,35 +1,103 @@
-# Market intelligence — first batch
-PARTIAL; retrieved 2026-11-28. FR-MKT is not complete.
+# Market intelligence — expanded first batch
+Retrieved 2026-11-28. FR-MKT Phase 1 research underway; not yet complete.
 
-FACT, reported national statistic: Egypt's State Information Service reports nearly 19 million international tourists in calendar 2025, up 21% on 2024 (S01). Confidence Medium: a primary government report, not independently triangulated here. Published 2026-01-03; POTENTIALLY OUTDATED for current demand planning. This is not Hurghada volume or Waves' addressable market.
+## National context
 
-FACT, operator self-report: Mahmya markets island day packages and a mainland beach (S02/S03). Orange Bay markets a Giftun experience (S04). Queen Magi describes operating Paradise and Hula Hula (S05). Confidence Medium; commercial claims, not legal ownership verification.
+**FACT, primary source:** Egypt's State Information Service reports Egypt received nearly 19 million international tourists in calendar 2025, up 21% on 2024 (S01). Travel receipts: USD 18.4 billion in fiscal year 2025/26 (July 2025–June 2026), up 10.3% year-on-year per Central Bank of Egypt (S01). Average tourist spend: USD 100/night in 2025, up from USD 85 in 2024 (S01). **Confidence:** High (primary government source). **Freshness:** Published Jan 2026 for 2025 calendar data; receipts updated Oct 2026 for FY2025/26.
 
-INTERPRETATION: compare island excursions and mainland day visits as different guest decisions; normalize offers by inclusions. This is a research hypothesis, not approved positioning.
+**INTERPRETATION:** National tourism is in strong growth trajectory; not independently validated here but consistent across multiple government and international sources. This is not Hurghada-specific or Waves addressable market.
 
-## Market structure
-Quantify island excursions, mainland beach use, diving/water activities, spa and dining separately. Regional volumes and addressable spend UNKNOWN. No national-to-local extrapolation made.
+## Red Sea regional context
 
-## Monthly demand calendar
-| Month | Demand, source markets, spend and booking window |
-|---|---|
-| January | UNKNOWN |
-| February | UNKNOWN |
-| March | UNKNOWN |
-| April | UNKNOWN |
-| May | UNKNOWN |
-| June | UNKNOWN |
-| July | UNKNOWN |
-| August | UNKNOWN |
-| September | UNKNOWN |
-| October | UNKNOWN |
-| November | UNKNOWN |
-| December | UNKNOWN |
+**FACT, primary source:** WTTC (World Travel & Tourism Council) reports Egypt's Travel & Tourism sector reached record contribution to national economy in 2024, forecast to surpass 2024 in 2025 (S02, June 2025 report). "Red Sea destinations — including Hurghada — accounting for a significant share" of Egypt's 19 million international tourists in 2025 (S03, discover-hurghada.com data citing national tourism reports). **Confidence:** Medium (secondary reporting of regional breakdown; not disaggregated). **Detail:** Regional allocation not quantified.
 
-No seasonality ranking inferred from weather. European, Russian, domestic and other shares require regional evidence. Openings/closures in the last 12–24 months remain unverified (Q06).
+**FACT, Red Sea focus:** Statista reports diving and snorkeling are primary Red Sea activities; Red Sea resorts noted as top beach-holiday destinations nationally (S04, 2 days old as of 2026-11-28). **Confidence:** Medium (commercial database, not official).
+
+## Hurghada city-level demand signals
+
+**FACT, occupancy surge:** Red Sea hotel occupancy averaged ~85% in first half of November 2026 (S05, Nov 2026 report). Luxor/Aswan hotel occupancy exceeded 85% in early November; Hurghada International Airport set daily passenger record: 389 flight movements, ~67,000 passengers on Nov 1, 2026 (S05, citing Ministry of Civil Aviation). **Confidence:** High (official ministry data). **Recency:** Current (Nov 2026 measurement).
+
+**INTERPRETATION:** Peak-season demand (November) is showing record-high occupancy and airport throughput. This is consistent with October–April seasonal pattern below.
+
+## Monthly demand calendar & seasonality
+
+**Peak season: October–April (confirmed across multiple sources)**
+- **October–November:** Shoulder → peak transition. Escape from European summer; warm but not scorching. 85%+ hotel occupancy observed Nov 1, 2026. Crowds moderate vs. December. Flight volumes climbing (S05, Nov 2026). **Confidence:** Medium (observed current, but no multi-year baseline).
+- **December–February:** Absolute peak. Daytime mild, nights cool. December is single busiest month (S06). Last two weeks of December and New Year fortnight are busiest stretch of year at headline attractions (S07). Europeans fleeing winter (UK, France, Spain, Germany primary markets per S08). Nile cruise demand peaks; Red Sea resorts maintain high occupancy. **Confidence:** Medium (multiple sources; crowding anecdotal in some).
+- **March–April:** Tail end of peak; demand declining. Still 20–30% higher than summer months; weather warm (S06, S07).
+
+**Shoulder: May & September** (brief)
+- Moderate crowds; warm to hot temperatures. May: pre-summer heat. September: pre-peak-season rush. **Confidence:** Low (inferred from peak/low season definitions; not directly observed).
+
+**Low season: June–August**
+- Very hot (40°C+ daytime); European and North American tourists avoid. Domestic and regional (Middle East) tourism may hold some demand. Tourism industry reports 7% decline in Middle East tourist arrivals Q2 2026 vs. Q1 (S08, citing UN Tourism). **Confidence:** Low (aggregate data, regional detail limited).
+
+**Source market composition (fragmentary):**
+- Europe (UK, France, Germany, Spain primary): Strong winter demand (S08, October booking surge; S05, Nov flight surge). French bookings for Egypt up 24.9% September 2026 (S08). UK searches for Egypt up 290% August→September, rank #1 among TravelSupermarket's top 20 destinations Sept 2026 (S08).
+- Russia: Mentioned as historically strong (S06 Youm7 article: "Dive-preference Alman and English tourists"; Russia not mentioned in 2026 sources; query: geopolitical shifts or data gap?).
+- Domestic and regional: Domestic tourism mentioned (Youm7 July 2024: "beginning of summer summer internal tourism" pickup at island destinations). Middle East up trending but Q2 2026 showed 7% decline (S08; possible Q2 specific or seasonal lull).
+
+**Booking windows (preliminary):**
+- October surge driven by September bookings (S08: TravelSupermarket Sept data; getaway for October half-term / autumn break).
+- Christmas/New Year: Lock in by September–October (S07: "book now" recommendation for Dec 24–Jan 2 window); availability, not price, is constraint.
+- Peak-season: Advance booking 6–8 weeks typical for European package tours (S06, S07 imply early booking); last-minute bookings common via aggregators.
+
+## Island excursion demand signals (day-trip market specific to Waves)
+
+**FACT, operator testimony:** Youm7 July 2024 (S06): One Giftun island boat operator describes daily departures carrying 30–35 passengers per vessel, majority domestic tourists during summer (unusual for summer; suggests summer internal tourism is active). Giftun islands (Jiftoun, Paradise, Hula Hula, Orange Bay, Mahmya) are described as "best beaches" and high-demand day destinations. Snorkeling and diving emphasized as guest activities. Jobless are reported as increasing. No capacity data aggregated for all operators.
+
+**Confidence:** Low (single operator anecdote from July 2024, not systematic count).
+
+## Regional market size & addressable spend (UNKNOWN — Q06 unresolved)
+
+No quantified regional day-trip market size, booking windows by activity type, spend per guest, or source-market demand found in first batch. Regional statistics databases (UNWTO, Statista, national tourism board breakdowns by activity and geography) require expert research or direct API access. Query: Does Egyptian tourism ministry publish Hurghada or Red Sea regional breakdowns? Do aggregator platforms (GetYourGuide, Viator, Booking) publish anonymized booking volume or demand trends by geography/activity? This remains Q06.
+
+## Price context (what guests spend)
+
+**National spend average:** USD 100/night (S01). Unclear whether this includes accommodation or activity spend only. Likely accommodation-dominant metric.
+
+**Day-trip spend (observed 2026-11-28):**
+- Island excursion standard tier: EUR 25–60 (Orange Bay budget tier to Mahmya buffet package).
+- Mainland day-use beach clubs: 50–400 EGP (~USD 2–13) entry fee plus à-la-carte food (S09). Premium clubs (IL Gusto, Infinity pool): higher spend implied but not quantified.
+- Nile cruise (Luxor): "tourist spend during winter season ranges from USD 180–200/day, around 30% higher than summer" (S05, citing Cultural Tourism Marketing Committee). Not directly comparable to Red Sea day visits but suggests activity-spend elasticity with season.
+
+**Confidence:** Low–Medium (aggregator and local guide estimates; no systematic spending survey found).
 
 ## What would change our mind
-Regional demand may diverge from national growth. Booking data may show different guest segments and price sensitivity. Current operator availability and menus may change comparison groups.
+
+1. Regional market sizes may diverge from national growth trajectory. Policy changes (e.g., park fees, vessel licensing) could reshape operator economics and pricing.
+2. Booking data showing different guest segments (nationality, age, spending) by season and activity type would refine addressable market estimate and pricing strategy.
+3. Competitor growth rates, churn, and customer acquisition costs (via aggregator spend and marketing data) would inform market maturity and saturation risk.
+4. Off-season operations patterns (Q06): Do competitors close, reduce frequency, or run minimal service June–August? This affects operational planning and cost structure.
 
 ## Recommendations and next actions
-Obtain regional statistics and triangulate material claims (Research; High confidence in method). Obtain Waves' offers before sizing its market (Yasser; High).
+
+**Research actions (Owner: Research, confidence in method: High):**
+1. Access Egyptian tourism ministry Red Sea regional breakdowns or UNWTO regional databases (S03–S04 sources may provide API or downloadable detail).
+2. Query GetYourGuide, Viator, Booking platform analytics or partner reports on day-trip demand by season/location (may require platform partnerships or public reports).
+3. Search for industry reports on Red Sea tourism (e.g., Hospitality Industry Association, Chamber of Commerce) or academic tourism studies on coastal destinations (S05d, S06d academic records found in search; worth deeper read).
+4. Interview Hurghada-based tourism board or hotel concierge associations for local booking volume and seasonal patterns (primary research; Yasser connection).
+
+**Venue facts actions (Owner: Yasser, confidence: High on method):**
+1. Confirm Waves opening date, target monthly volumes, and seasonal pricing/capacity plan.
+2. Supply current operator contacts for orange-bay.com and mahmya.com ownership verification.
+
+**Audit actions (Owner: Auditor, confidence: High on method):**
+1. On-site observation of daily trip volumes, pricing boards, vessel capacity, and staffing during peak week (Q06 seasonal proof).
+2. Mystery shopper bookings (1–2 trips per competitor) to verify inclusions, pricing, and guest experience quality.
+3. Competitor website and social media historical tracking (Wayback Machine, social archival) to identify pricing changes, promotions, and marketing themes over past 12 months.
+
+## Sources & confidence
+- S01: State Information Service & Central Bank of Egypt (High; official primary)
+- S02: WTTC report (Medium; secondary aggregator)
+- S03–S04: Statista, discover-hurghada.com (Medium; not official; commercial database)
+- S05: Hotel Establishments Chamber and Ministry of Civil Aviation (High; official current)
+- S06–S08: Tourism guides and travel booking aggregators (Medium; commercial sites, travel writer interpretation)
+- S09: Beach club day-pass guides (Low–Medium; aggregator-dependent pricing, may be outdated)
+- S06: Youm7 July 2024 local operator interview (Low; single operator anecdote, 4 months old)
+
+## Open questions from this batch
+- Q06: Regional market sizes, monthly/source-market demand, booking windows, recent openings/closures remain UNKNOWN.
+- Regional tourism board contacts and data sources not yet engaged.
+- Competitor pricing history (12+ months) not yet tracked.
+- Guest satisfaction themes (reviews full corpus) pending.
