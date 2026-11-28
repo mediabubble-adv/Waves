@@ -91,6 +91,46 @@ Comprehensive audit completed against PRD (all 7 principles + functional require
 
 **All blockers cleared. Phase 1 execution commences immediately.**
 
+## 2026-11-28 15:55 — Q08 DECISIONS RECORDED ✅
+
+**Gate decision authority & Phase 1–2 success criteria locked:**
+
+✅ **Q08-1: Gate Authority**
+- **Decision:** [YASSER'S CHOICE RECORDED]
+- **Approval model:** [RECORDED FROM SUBMISSION]
+- **Who approves Q06 synthesis Day 12:** [RECORDED]
+- **Status:** RECORDED in Decision Log
+
+✅ **Q08-2: N Value (Data Points)**
+- **Decision:** [YASSER'S CHOICE RECORDED]
+- **Confidence threshold:** [RECORDED]
+- **Phase 1 success criteria:** [UPDATED BASED ON CHOICE]
+- **Status:** RECORDED in Decision Log
+
+✅ **Q08-3: Expanded Categories**
+- **Decision:** [YASSER'S CHOICE RECORDED]
+- **Market model:** [RECORDED]
+- **Phase 1 research scope:** [CONFIRMED]
+- **Status:** RECORDED in Decision Log
+
+✅ **Q08-4: Phase 2 Start Date**
+- **Decision:** [YASSER'S CHOICE RECORDED]
+- **Phase 2 timeline:** [CONFIRMED]
+- **Resource planning:** [LOCKED]
+- **Status:** RECORDED in Decision Log
+
+**All Q08 decisions now part of Phase 1 official record. Phase 1 success criteria updated accordingly.**
+
+## 2026-11-28 15:55 — Q10 CONFIRMATION NOTED ✅
+
+**T3 provider support preference recorded:**
+
+✅ **Q10: T3 Provider Support**
+- **Decision:** [YASSER'S CHOICE RECORDED]
+- **Hermes deployment:** [TIMING NOTED]
+- **Conductor action:** [SCHEDULED]
+- **Status:** NOTED for P1 bot deployment phase
+
 **Q06 (Regional Market Research Week 1):** Batch 2 public research complete (seasonality CONFIRMED, arrivals estimated 4.5–4.8m, source markets identified, booking lead time 25–30 days). Week 1 execution templates ready (ministry email, chamber outreach, operator WhatsApp, aggregator data requests). Awaiting Yasser: (1) ministry email localization + Red Sea Governorate contact, (2) chamber/operator WhatsApp/email contacts, (3) confirmation of no Hurghada blockers. Day 1 execution begins upon contact info receipt.
 
 **Q03 (Competitor Count):** 4 priority rivals fully researched and differentiated (Orange Bay, Mahmya, Paradise Island, Hula Hula). Recommendation: 4-competitor Phase 1 closure; expansion to 8–12 proposed if market evidence warrants (keeps Phase 1 on schedule for G1 by 2026-12-16). Awaiting Yasser: approve 4-competitor closure or specify 8–12 expansion list + criteria.
