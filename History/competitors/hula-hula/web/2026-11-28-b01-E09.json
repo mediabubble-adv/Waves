@@ -1,0 +1,17 @@
+{
+  "evidence_id": "E09",
+  "source_url": "https://www.queenmagicorp.com/tours?category=1",
+  "final_url": "https://www.queenmagicorp.com/tours?category=1",
+  "retrieved_date": "2026-11-28",
+  "timezone": "Africa/Cairo",
+  "tool": "Firecrawl scrape",
+  "fetch_mode": "maxAge=0; basic; no bypass",
+  "status_code": 200,
+  "title": "Tour Packages | QUEEN MAGI CORPORATION",
+  "language": "en-US",
+  "modified_time": null,
+  "method": "redacted text extraction; screenshots viewport only where present",
+  "limitations": "Not full-site coverage. PII redaction can incorrectly replace business names. Historical modification dates do not establish price validity.",
+  "links": [],
+  "screenshot_requested": true
+}

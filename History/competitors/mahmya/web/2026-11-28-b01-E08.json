@@ -1,0 +1,17 @@
+{
+  "evidence_id": "E08",
+  "source_url": "https://www.mahmya.com/programs/",
+  "final_url": "https://www.mahmya.com/programs/",
+  "retrieved_date": "2026-11-28",
+  "timezone": "Africa/Cairo",
+  "tool": "Firecrawl scrape",
+  "fetch_mode": "maxAge=0; basic; no bypass",
+  "status_code": 200,
+  "title": "Programs - Mahmya",
+  "language": "en",
+  "modified_time": "2025-11-06T12:31:39+00:00",
+  "method": "redacted text extraction; screenshots viewport only where present",
+  "limitations": "Not full-site coverage. PII redaction can incorrectly replace business names. Historical modification dates do not establish price validity.",
+  "links": [],
+  "screenshot_requested": true
+}

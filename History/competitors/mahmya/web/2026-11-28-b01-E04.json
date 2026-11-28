@@ -1,0 +1,22 @@
+{
+  "evidence_id": "E04",
+  "source_url": "https://www.mahmya.com/beach-menu",
+  "final_url": "https://www.mahmya.com/beach-menu/",
+  "retrieved_date": "2026-11-28",
+  "timezone": "Africa/Cairo",
+  "tool": "Firecrawl scrape",
+  "fetch_mode": "maxAge=0; basic; no bypass",
+  "status_code": 200,
+  "title": "Beach Menu - Mahmya",
+  "language": "en",
+  "modified_time": "2026-05-23T13:38:34+00:00",
+  "method": "redacted text extraction; screenshots viewport only where present",
+  "limitations": "Not full-site coverage. PII redaction can incorrectly replace business names. Historical modification dates do not establish price validity.",
+  "links": [
+    "https://www.mahmya.com/beach-menu/#main",
+    "https://www.mahmya.com/beach-menu/#page",
+    "https://www.mahmya.com/beach/",
+    "https://www.mahmya.com/beach/#contact"
+  ],
+  "screenshot_requested": false
+}

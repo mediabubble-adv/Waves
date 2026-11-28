@@ -1,0 +1,20 @@
+{
+  "phase": "P1",
+  "milestone": "M0 local foundation; runtime/review pending",
+  "g1": {
+    "market_study": false,
+    "competitor_profiles": false,
+    "collection_complete": false,
+    "waves_baseline": false,
+    "competitor_audits": false,
+    "synthesis": false,
+    "cross_provider_review": false,
+    "yasser_approval": false
+  },
+  "priority_competitors": [
+    "orange-bay",
+    "mahmya",
+    "paradise-island",
+    "hula-hula"
+  ]
+}

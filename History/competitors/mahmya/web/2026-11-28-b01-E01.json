@@ -1,0 +1,28 @@
+{
+  "evidence_id": "E01",
+  "source_url": "https://www.mahmya.com/faq/",
+  "final_url": "https://www.mahmya.com/faq/",
+  "retrieved_date": "2026-11-28",
+  "timezone": "Africa/Cairo",
+  "tool": "Firecrawl scrape",
+  "fetch_mode": "maxAge=0; basic; no bypass",
+  "status_code": 200,
+  "title": "FAQs - Mahmya",
+  "language": "en",
+  "modified_time": "2025-11-17T10:27:26+00:00",
+  "method": "redacted text extraction; screenshots viewport only where present",
+  "limitations": "Not full-site coverage. PII redaction can incorrectly replace business names. Historical modification dates do not establish price validity.",
+  "links": [
+    "https://www.mahmya.com/faq/#main",
+    "https://www.mahmya.com/faq/#page",
+    "https://www.mahmya.com/island/",
+    "https://www.mahmya.com/programs/",
+    "https://goo.gl/maps/K4ZmJHv6USr",
+    "https://www.mahmya.com/transportation/",
+    "https://www.mahmya.com/activties/",
+    "https://www.mahmya.com/island-menu/",
+    "https://www.mahmya.com/island-menu#beverages",
+    "https://www.mahmya.com/contact-us/"
+  ],
+  "screenshot_requested": true
+}

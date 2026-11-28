@@ -1,0 +1,30 @@
+{
+  "evidence_id": "E03",
+  "source_url": "https://www.mahmya.com/programs/",
+  "final_url": "https://www.mahmya.com/programs/",
+  "retrieved_date": "2026-11-28",
+  "timezone": "Africa/Cairo",
+  "tool": "Firecrawl scrape",
+  "fetch_mode": "maxAge=0; basic; no bypass",
+  "status_code": 200,
+  "title": "Programs - Mahmya",
+  "language": "en",
+  "modified_time": "2025-11-06T12:31:39+00:00",
+  "method": "redacted text extraction; screenshots viewport only where present",
+  "limitations": "Not full-site coverage. PII redaction can incorrectly replace business names. Historical modification dates do not establish price validity.",
+  "links": [
+    "https://www.mahmya.com/programs/#main",
+    "https://www.mahmya.com/programs/#page",
+    "https://www.mahmya.com/island/",
+    "https://www.mahmya.com/programs/",
+    "https://www.mahmya.com/programs/#1681202755001-baa27c96-3a64",
+    "https://www.mahmya.com/programs/#1684060741362-9e602cdb-a85f",
+    "https://www.mahmya.com/programs/#",
+    "https://www.mahmya.com/programs/#1681820894821-ccd154dd-406c",
+    "https://www.mahmya.com/programs/#1684060757504-56fc8277-d41d",
+    "https://www.mahmya.com/programs/#1681820893904-e356739c-d60e",
+    "https://www.mahmya.com/programs/#1684060767288-a1f20b34-5abf",
+    "https://goo.gl/maps/K4ZmJHv6USr"
+  ],
+  "screenshot_requested": false
+}
