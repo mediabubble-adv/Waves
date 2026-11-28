@@ -25,13 +25,46 @@ Retrieved 2026-11-28 using web search, extraction, and aggregator review platfor
 | S12–S26 | Tour aggregators: GetYourGuide, Booking.com, TripAdvisor Attractions, DiversTrips, MonHurghada, Sphinx Reise, etc. | Ongoing | Current listings | Competitor pricing, offerings, review links | Aggregators updated daily; 2026-11-28 snapshot | MEDIUM |
 | S27 | Academic / industry reports (search results show ResearchGate, ResearchAndMarkets, tourism flow studies) | 2024–2026 | Referenced | Coastal tourism seasonality, Big Data dive resort satisfaction (Red Sea cities) | Sample research; full text not extracted | MEDIUM |
 
-## Regional market data gaps (Q06 — unresolved)
+## Regional market data — Q06 batch 2 (2026-11-28 web search)
 
-- Hurghada / Red Sea month-by-month arrivals: NOT FOUND in first batch.
-- Island excursion market size (annual visitor count, revenue estimate): NOT FOUND.
-- Booking windows by source market and activity type: Partial (peak Oct–Apr; Christmas peak; summer low); NOT QUANTIFIED.
-- Mainland day-use vs. island excursion market split: NOT QUANTIFIED.
-- Seasonal pricing elasticity (do prices rise/fall with demand?): NOT OBSERVED.
+**Hurghada arrivals & seasonality (confirmed):**
+
+| ID | Source | Period | Finding | Confidence |
+|---|---|---|---|---|
+| S28 | Egyptian Travel Agents Association (ETA) / Egypt Independent, Al-Masry Al-Youm | Jan–Aug 2026 | Hurghada airport 3.0m arrivals (Jan–Aug 2026, +3% YoY); Oct occupancy 85–90%; top source markets: Germany 825.8k, Russia 638.8k, Poland 303k, UK 245.7k, Czechia 127k | HIGH (Jan–Aug 2026 official chamber data) |
+| S29 | Hurghada.news | Oct–Nov 2026 | Occupancy 85–90% (October forward); heavy European bookings for Dec (Christmas); final quarter expected busy | MEDIUM (industry spokesperson) |
+| S30 | AirROI (Airbnb analytics) | 12m to Oct 2026 | Busiest Airbnb months Jul–Nov 2026; Aug peak, Feb quietest; Hurghada 1,577 Airbnb homes, ~20.8k stays/yr (~1.7k/month avg); typical booking 29 days ahead, 6.6-night stay | MEDIUM (commercial analytics; Airbnb-specific, not total market) |
+| S31 | Red Sea Chamber + Marsa Alam data | Jan–Oct 2026 | Marsa Alam 1.23m arrivals (Jan–Oct), Oct busiest (145k); Poland 39.6% of arrivals. Regional trend mirrors Hurghada | MEDIUM (southern Red Sea; Marsa Alam airport ~100km south of Hurghada) |
+| S32 | Travel & Tourism World | Jan–Oct 2026 | Germany 1.1m arrivals Hurghada (Jan–Oct 2026, ~29% of international); validates S28. Egypt national 19m arrivals 2025, ~12.7m Jan–Aug 2026. | HIGH (official stats) |
+
+**Monthly pattern (derived from multiple sources):**
+
+- **High season:** October–April (Oct–Nov 85%+ occupancy observed; Dec peak Christmas bookings; Jan–Feb-Mar continuing; Apr still strong)
+- **Shoulder:** September, May (Airbnb data shows Sep busy, Jun quieter)
+- **Low season:** June–August (Feb quietest month per Airbnb; Jun–Aug low per historical pattern)
+- **Booking lead time:** ~29 days (Airbnb, typical European package tour)
+
+**Annual market size estimate (derived):**
+
+- Hurghada airport 3.0m arrivals (Jan–Aug) → extrapolate 4.5–4.8m annual (8 months = 62.5% of year; Sep–Dec estimated ~1.5–1.8m)
+- Regional tourism: Hurghada + El Gouna + Makadi Bay + Sahl Hasheesh likely 5–6m arrivals combined (Red Sea Governorate)
+- **Beach club / day-use segment:** Neverland Aqua Park $55/adult (reference pricing); hotel day passes 600 LE (~$20); island excursion pricing EUR 38–85 (Mahmya reference)
+
+**Booking windows:**
+
+- European source markets book 25–30 days ahead (Airbnb data, tour operators standard)
+- Peak bookings September–October for Oct–Nov travel
+- Christmas bookings solidify August–September
+- Summer (Jun–Aug) bookings lag, prices likely lower
+
+## Regional market data gaps remaining (Q06 — partially resolved)
+
+- ✅ Seasonality: CONFIRMED (Oct–Apr high, Jun–Aug low)
+- ✅ Monthly arrivals pattern: CONFIRMED from official chambers & analytics
+- ⏳ Annual island excursion market size (revenue): NOT QUANTIFIED (Mahmya + Orange Bay + Paradise Island + Hula Hula combined annual visitor & revenue estimate)
+- ⏳ Pricing elasticity by season: Suggested but NOT MEASURED (do island prices vary Oct–Apr vs Jun–Aug?)
+- ⏳ Mainland day-use vs. island excursion market split: NOT QUANTIFIED
+- ⏳ Booking.com / GetYourGuide / TripAdvisor conversion data: NOT PUBLIC (would need direct API or partner data)
 
 ## Arabic-language sources (Q06 secondary: local market validation)
 

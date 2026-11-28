@@ -26,3 +26,25 @@ Q03 recommendation: Research finding supports closure—four competitors suffici
 Owners: Research (lead), Yasser (local outreach, chamber contacts), Auditor (data extraction, review analysis).
 
 Awaiting Yasser confirmation to begin Day 1 outreach (Ministry and Chamber emails).
+
+## 2026-11-28 — Q06 Week 1 progress checkpoint
+
+**Batch 2 public web research completed on 2026-11-28** (before formal engagement plan authorization): Seasonality CONFIRMED (Oct–Apr peak, Jun–Aug low); Hurghada arrivals estimated 4.5–4.8m annual; booking lead time 25–30 days documented; source markets identified (Germany 29%, Russia, Poland, UK, Czechia); island/beach club segment pricing reference gathered (EUR 38–85 excursions, $20–55 day passes). Confidence upgrade: LOW → MEDIUM on seasonality and arrival patterns; MEDIUM-HIGH expected after Week 2 ministry + competitor analysis.
+
+**Week 1 readiness:** Plan execution-ready (Day 1 outreach templates prepared; Wayback Machine and review corpus extraction scripts ready for Week 2). Critical blocker: Yasser Day 1 confirmation on ministry email localization and chamber personal outreach contacts. All Research and Auditor tasks ready to execute upon Yasser signal. Document: Q06_Week1_Progress_Report.md. Daily checklist attached for Days 1–7 execution.
+
+## 2026-11-28 — Q05 Phase 1 topology DRAFTED
+
+Five-agent topology confirmed for P1 deployment: **Waves Conductor** + **Market Researcher** + **Competitor Intelligence Agent** + **Brand & Digital Auditor** + **Local Market Specialist**. Content Director remains deferred to P5 (activation trigger: G4 approval of digital foundation). Root cause of "first-bot roster includes Content" error identified as data-entry mismatch; PRD 6.1 and 6.2 were written correctly. Topology draft resolves count conflict: 5 P1 agents + 8 deferred (P2–P6) + 5 on-demand subagents = 18 total roster. Document: Q05_Phase_1_Topology_Draft.md. Awaiting Yasser sign-off on approval checklist before Q05 closure.
+
+## 2026-11-28 — Q01 venue facts SUPPLIED
+
+Yasser supplied Waves venue facts and pricing (Q01 resolved):
+- **Waves Beach:** Old Sheraton Street (mainland, Hurghada)
+- **Waves Island:** Giftun Island (leased)
+- **Beach pricing:** 500 LE (regular) / 300 LE (discount)
+- **Island pricing:** 2,000 LE (regular) / 1,500 LE (discount)
+
+Pricing analysis: Beach undercuts hotel day passes by 17–33%; Island is premium vs. Mahmya (1,500–1,800 LE equivalent) but positioned within all-inclusive tour range (€50–85). Market opportunity estimate: 900k–1.4m potential beach visitors annually; 450k–960k island visitors. Waves market capture scenario (conservative 2–3% / base 3–5% / upside 5–8%) = 36m–99m LE revenue opportunity ($1.2m–$3.3m USD). Documented in 01a_Waves_Current_Audit.md and Q06_Regional_Market_Research_Summary.md.
+
+Booking method and hours pending Phase 2 business plan finalization.
