@@ -18,3 +18,11 @@ Competitor research on Orange Bay, Mahmya, Paradise Island, Hula Hula completed 
 Market intelligence batch 1 completed: National tourism growth confirmed (19m tourists +21% 2025, USD 18.4b receipts). Red Sea seasonal pattern confirmed (Oct–Apr peak, Dec peak, Jun–Aug low). Hurghada hotel occupancy 85%+ observed November 2026. Regional market sizes and monthly breakdowns remain unquantified (Q06 partially unresolved; 2-week path to resolution proposed).
 
 Q03 recommendation: Research finding supports closure—four competitors sufficiently differentiated for Phase 1 without expansion to 8–12. Expansion proposed with evidence-based reasoning per Q03 instruction.
+
+## 2026-11-28 — Q06 regional data engagement AUTHORIZED
+
+2-week engagement plan authorized effective 2026-11-28. Structured approach: Week 1 outreach (ministry, chambers, aggregator platforms, competitor operators); Week 2 analysis (pricing history, review corpus, stakeholder interviews). Engagement plan documented (specs/phase-1/q06-engagement-plan.md). Target completion 2026-12-12. Expected confidence upgrade from LOW to MEDIUM-HIGH on regional market sizes, booking windows, and off-season operations. Success metric: monthly demand curve, annual market size estimate (visitor or revenue range), and pricing elasticity observations.
+
+Owners: Research (lead), Yasser (local outreach, chamber contacts), Auditor (data extraction, review analysis).
+
+Awaiting Yasser confirmation to begin Day 1 outreach (Ministry and Chamber emails).
